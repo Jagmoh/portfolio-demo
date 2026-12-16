@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d18">
+    <meta name="description"
+        content="Jagmohan's portfolio — a computer science student interested in full-stack web development.">
+    <title>Jagmohan | Portfolio</title>
+    <link rel="stylesheet" href="01-first.css">
+</head>
+
+<body>
+    <main class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="#home" aria-label="Jagmohan, home"><span
+                    style="color: #00a2ff;">J</span><span>M</span><span style="color: #35f505;">K</span></a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+        <hr style="border: 1px solid #f53faf; margin-top: 0; margin-bottom: 0;">
+        <section class="hero panel" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> FRONTEND DEVELOPER | COMPUTER SCIENCE STUDENT</p>
+                <h1 id="hero-title">Hi, I'm <span>Jagmohan</span></h1>
+                <p class="hero-description">
+                    I'm Pursuing My<span style="background: linear-gradient(110deg, #00a2ff, #ff019d); -webkit-background-clip: text;
+                    background-clip: text; color: transparent;"> Master's in Computer Science</span> and am passionate about
+                    <span style="background: linear-gradient(110deg, #35f505, #ff019d); -webkit-background-clip: text;
+                    background-clip: text; color: transparent; ">full-stack web development</span>. I enjoy learning, building, and
+                    bringing
+                    useful ideas to life on the web.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">View Projects <span
+                            aria-hidden="true">↗</span></a>
+                    <a class="button button-secondary" href="#contact">Contact Me</a>
+                </div>
+            </div>
+
+            <aside class="quick-info" aria-label="A few things about me">
+                <p class="card-label">QUICK INFO</p>
+                <ul>
+                    <li style="color: #39d99a99; font-family: 'Courier New', monospace; letter-spacing: 0.5px;">Full-stack enthusiast</li>
+                    <li style="color: #39d99a99; font-family: 'Courier New', monospace; letter-spacing: 0.5px;">Curious problem solver</li>
+                    <li style="color: #39d99a99; font-family: 'Courier New', monospace; letter-spacing: 0.5px;">Always learning</li>
+                </ul>
+                <div class="info-divider"></div>
+                <p class="card-label">CURRENTLY STUDYING</p>
+                <p class="info-detail"  style=" font-family: 'Courier New', monospace; font-weight: bold; letter-spacing: 0.5px;">M.Sc. Computer Science</p>
+            </aside>
+        </section>
+
+        <section class="content-section panel" id="about" aria-labelledby="about-title">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE INTRODUCTION</p>
+                <h2 id="about-title">About Me</h2>
+            </div>
+            <p class="section-copy">
+                My studies include B.A., and I'm currently pursuing a Master's in Computer
+                Science at Maharaja Ganga Singh University. I'm interested in full-stack web
+                development and enjoy exploring how thoughtful design and code can work
+                together to make useful digital experiences. My career goal is to become a
+                professional full-stack developer and create accessible, useful websites.
+            </p>
+            <ul class="interest-row" aria-label="Interests">
+                <li>Coding</li>
+                <li>Reading</li>
+                <li>Playing games</li>
+            </ul>
+        </section>
+
+        <section class="content-section panel" id="skills" aria-labelledby="skills-title">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'M LEARNING</p>
+                <h2 id="skills-title">Skills</h2>
+            </div>
+            <ul class="skill-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>jQuery</li>
+                <li>Bootstrap</li>
+            </ul>
+        </section>
+
+        <section class="content-section panel" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <p class="eyebrow">SELECTED WORK</p>
+                <h2 id="projects-title">My Projects</h2>
+            </div>
+            <p class="section-copy">A few projects I'm working on and learning from.</p>
+            <div class="project-list">
+                <article class="project-card">
+                    <span class="project-number" style="color: #00a2ff;">01</span>
+                    <h3>Student Registration Form</h3>
+                    <p>A responsive HTML form with fields for student details and validation.</p>
+                </article>
+                <article class="project-card">
+                    <span class="project-number" style="color: #f53faf;">02</span>
+                    <h3>Personal Portfolio</h3>
+                    <p>A modern one-page portfolio created with semantic HTML and responsive CSS.</p>
+                </article>
+                <article class="project-card">
+                    <span class="project-number" style="color: #f8be00;">03</span>
+                    <h3>Responsive Layout</h3>
+                    <p>A mobile-friendly web layout built using CSS Flexbox and Grid.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section panel" id="contact" aria-labelledby="contact-title">
+            <div class="contact-info">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2 id="contact-title">Contact Me</h2>
+                <p class="section-copy">Have a question or want to work together? Get in touch.</p>
+                <a class="button button-primary" href="mailto:Jagmohan@gmail.com">Email Me <span
+                        aria-hidden="true">↗</span></a>
+                <a class="contact-detail" href="tel:1111155555">11111-55555</a>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+                </div>
+                <button class="button button-primary form-button" type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <footer class="site-footer">
+            <p>© 2026 Jagmohan. Made with care.</p>
+            <a href="#home">Back to top ↑</a>
+        </footer>
+    </main>
+</body>
+
+</html>
